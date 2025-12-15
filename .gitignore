@@ -1,0 +1,14 @@
+# Dependencias de Node
+/node_modules
+
+# Archivos de Compilación de Hardhat
+/cache
+/artifacts
+
+# CLAVES PRIVADAS Y VARIABLES DE ENTORNO (CRÍTICO)
+.env
+
+# Archivos del sistema operativo (Opcional, pero útil)
+.DS_Store
+Thumbs.db
+Billetera.docx
